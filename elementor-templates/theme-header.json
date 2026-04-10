@@ -1,42 +1,38 @@
 {
   "version": "0.4",
-  "title": "AI4TEACHERS - Site Header",
+  "title": "AI4TEACHERS – Site Header",
   "type": "header",
   "page_settings": {},
   "content": [
     {
-      "id": "c82d4e23",
+      "id": "708bc985",
       "elType": "container",
       "isInner": false,
       "isLocked": false,
       "settings": {
         "content_width": "full",
-        "flex_direction": "row",
+        "css_classes": "section-header",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
         "padding": {
           "unit": "px",
           "top": "0",
-          "right": "0",
+          "right": "80",
           "bottom": "0",
-          "left": "0",
+          "left": "80",
           "isLinked": false
         },
-        "custom_css_classes": "section-header",
-        "align_items": "center",
-        "justify_content": "space-between",
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "box_shadow_box_shadow_type": "yes",
-        "box_shadow_box_shadow": {
-          "color": "rgba(0,0,0,0.06)",
-          "blur": 12,
-          "spread": 0,
-          "horizontal": 0,
-          "vertical": 2
+        "min_height": {
+          "unit": "px",
+          "size": 72,
+          "sizes": []
         }
       },
       "elements": [
         {
-          "id": "948893e9",
+          "id": "e9d4f811",
           "elType": "widget",
           "isInner": false,
           "isLocked": false,
@@ -60,38 +56,31 @@
           "elements": []
         },
         {
-          "id": "1f9adcc9",
+          "id": "ce30cddc",
           "elType": "widget",
           "isInner": false,
           "isLocked": false,
           "widgetType": "nav-menu",
           "settings": {
-            "menu": "main-menu",
             "layout": "horizontal",
-            "align_items": "center",
             "submenu_indicator": "chevron",
             "heading_mobile_dropdown": "tablet",
             "toggle_align": "right",
-            "text_color": {
-              "color": "#5A6070"
-            },
-            "text_color_hover": {
-              "color": "#1A5276"
-            },
+            "text_color": "#5A6070",
+            "text_color_hover": "#1A5276",
             "typography_typography": "custom",
             "typography_font_family": "Inter",
             "typography_font_weight": "500",
             "typography_font_size": {
               "unit": "px",
-              "size": 14
-            },
-            "pointer": "underline",
-            "animation_duration": 200
+              "size": 14,
+              "sizes": []
+            }
           },
           "elements": []
         },
         {
-          "id": "ea966cd1",
+          "id": "ddc8ddd9",
           "elType": "widget",
           "isInner": false,
           "isLocked": false,
@@ -99,16 +88,18 @@
           "settings": {
             "text": "Join the MOOC",
             "link": {
-              "url": "#contact"
+              "url": "#contact",
+              "is_external": false
             },
-            "button_type": "info",
             "background_color": "#F4A623",
-            "button_text_color": "#FFFFFF",
+            "button_text_color": "#fff",
+            "typography_typography": "custom",
             "typography_font_family": "Manrope",
             "typography_font_weight": "700",
             "typography_font_size": {
               "unit": "px",
-              "size": 14
+              "size": 14,
+              "sizes": []
             },
             "border_radius": {
               "unit": "px",
@@ -125,9 +116,7 @@
               "bottom": 9,
               "left": 22,
               "isLinked": false
-            },
-            "hover_color": "#FFFFFF",
-            "background_hover_color": "#D4891A"
+            }
           },
           "elements": []
         }

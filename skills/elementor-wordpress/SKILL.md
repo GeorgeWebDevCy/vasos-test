@@ -198,75 +198,131 @@ Build and approve **one section at a time** across all pages before generating a
 ## Step 5 — Elementor JSON Generation
 
 Once all sections for a page are approved, generate the Elementor importable JSON.
+Save to `elementor-templates/[slug].json` in the repo. Generate via a Python script.
 
-### JSON structure
+### Top-level structure
 
 ```json
 {
   "version": "0.4",
-  "title": "Page Title",
+  "title": "AI4TEACHERS – Home",
   "type": "page",
-  "page_settings": {},
-  "content": [
-    {
-      "id": "UNIQUE_8CHAR_HEX",
-      "elType": "container",
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "row",
-        "custom_css_classes": "section-l"
-      },
-      "elements": [
-        {
-          "id": "UNIQUE_8CHAR_HEX",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Your Heading",
-            "header_size": "h1"
-          }
-        }
-      ]
-    }
-  ]
+  "page_settings": { "hide_title": "yes", "template": "elementor_canvas" },
+  "content": [ /* array of container objects */ ]
 }
 ```
 
-### JSON rules
+**`type` values:** `"page"`, `"header"`, `"footer"`, `"section"`, `"popup"`
 
-- Every `id` must be a unique 8-character hex string (generate randomly)
-- Always use `"elType": "container"` — never `"section"` or `"column"` (legacy)
-- **Never nest a container inside a container** — all widgets go directly into the top-level container
-- Apply spacing via `"custom_css_classes"` using `section-*` classes, never inline padding
-- `"content_width": "full"` on all outermost containers
-- For side-by-side layouts use `"flex_direction": "row"` and place widgets directly in the container with `"flex_size": "1"` on each widget's settings
-- Save each page's JSON to `elementor-templates/[page-slug].json` in the repo
+---
 
-### Common widget settings reference
+### Container element — VERIFIED SETTING KEYS
 
-**Heading widget:**
+Every element has `"id"` (unique 8-char hex), `"elType"`, `"isInner"`, `"isLocked"`, `"settings"`, `"elements"`.
+
+**Flex container (default):**
 ```json
-{ "widgetType": "heading", "settings": { "title": "Text", "header_size": "h2", "align": "left" } }
+{
+  "id": "a1b2c3d4", "elType": "container", "isInner": false, "isLocked": false,
+  "settings": {
+    "content_width": "full",
+    "css_classes": "section-xl",
+    "flex_direction": "row",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_gap": { "column": "32", "row": "0", "isLinked": false, "unit": "px" },
+    "flex_wrap": "wrap",
+    "background_background": "classic",
+    "background_color": "#1A5276",
+    "padding": { "unit": "px", "top": "80", "right": "80", "bottom": "80", "left": "80", "isLinked": true }
+  },
+  "elements": []
+}
 ```
 
-**Text Editor widget:**
+**Grid container (2-column layout):**
 ```json
-{ "widgetType": "text-editor", "settings": { "editor": "<p>Body copy here</p>" } }
+{
+  "id": "a1b2c3d4", "elType": "container", "isInner": false, "isLocked": false,
+  "settings": {
+    "content_width": "full",
+    "container_type": "grid",
+    "css_classes": "section-xl",
+    "grid_columns_grid": { "unit": "fr", "size": 2, "sizes": [] },
+    "grid_gaps": { "column": "64", "row": "32", "isLinked": false, "unit": "px" },
+    "grid_auto_flow": "row",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "elements": []
+}
 ```
 
-**Button widget:**
+**Widget in a grid container** — use `grid_column` and `grid_row` (no underscore prefix):
 ```json
-{ "widgetType": "button", "settings": { "text": "Label", "link": { "url": "#" }, "button_type": "info" } }
+{
+  "id": "e5f6g7h8", "elType": "widget", "isInner": false, "isLocked": false,
+  "widgetType": "heading",
+  "settings": {
+    "title": "Hello World",
+    "header_size": "h2",
+    "grid_column": "1",
+    "grid_row": "1 / span 2"
+  },
+  "elements": []
+}
 ```
 
-**Image widget:**
+**Inner (nested) container** — set `"isInner": true`. Use sparingly; only needed when multiple widgets must be grouped inside a grid cell (e.g. footer columns):
 ```json
-{ "widgetType": "image", "settings": { "image": { "url": "", "id": "" }, "image_size": "full" } }
+{ "id": "...", "elType": "container", "isInner": true, "isLocked": false, "settings": { "flex_direction": "column", "flex_gap": { "column": "0", "row": "16", "isLinked": false, "unit": "px" } }, "elements": [] }
 ```
 
-**Nav Menu widget (Pro):**
+---
+
+### Critical settings rules (sourced from live Elementor editor inspection)
+
+| Wrong (will be ignored) | Correct |
+|------------------------|---------|
+| `"custom_css_classes"` | `"css_classes"` |
+| `"grid_template_columns_custom": "1fr 1fr"` | `"grid_columns_grid": { "unit": "fr", "size": 2, "sizes": [] }` |
+| `"grid_columns_responsive"` | Remove — not a valid key |
+| `"column_gap": {...}` | `"flex_gap"` (flex) or `"grid_gaps"` (grid) |
+| `"align_items"` (bare) | `"flex_align_items"` |
+| `"justify_content"` (bare) | `"flex_justify_content"` |
+| `"gap"` (bare) | `"flex_gap"` or `"grid_gaps"` |
+| `"_grid_column"`, `"_grid_row"` | `"grid_column"`, `"grid_row"` |
+| `"background_color": "#hex"` alone | Always add `"background_background": "classic"` too |
+
+---
+
+### Widget settings reference
+
+**Heading:**
 ```json
-{ "widgetType": "nav-menu", "settings": { "menu": "MENU_SLUG", "layout": "horizontal" } }
+{ "title": "Text", "header_size": "h2", "title_color": "#1A5276",
+  "typography_typography": "custom", "typography_font_family": "Manrope",
+  "typography_font_weight": "800", "typography_font_size": { "unit": "px", "size": 40, "sizes": [] } }
+```
+
+**Text Editor:** `{ "editor": "<p>Body copy</p>" }`
+
+**Button:**
+```json
+{ "text": "Label", "link": { "url": "#", "is_external": false },
+  "background_color": "#F4A623", "button_text_color": "#fff",
+  "border_radius": { "unit": "px", "top": 8, "right": 8, "bottom": 8, "left": 8, "isLinked": true },
+  "text_padding": { "unit": "px", "top": 10, "right": 24, "bottom": 10, "left": 24, "isLinked": false } }
+```
+
+**Image:** `{ "image": { "url": "REPLACE", "id": "" }, "image_size": "full" }`
+
+**Nav Menu (Pro):** `{ "layout": "horizontal", "text_color": "#5A6070", "text_color_hover": "#1A5276" }`
+
+**Icon List (Pro):**
+```json
+{ "icon_list": [ { "_id": "uid8hex", "text": "Label", "link": { "url": "#" } } ],
+  "space_between": { "unit": "px", "size": 10 }, "text_color": "#5A6070" }
 ```
 
 ---
@@ -301,9 +357,29 @@ Build the Header and Footer as **Theme Builder templates**, not as part of any p
   "title": "Site Header",
   "type": "header",
   "page_settings": {},
-  "content": [ ... ]
+  "content": [
+    {
+      "id": "a1b2c3d4", "elType": "container", "isInner": false, "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "section-header",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        { "id": "e1f2g3h4", "elType": "widget", "isInner": false, "isLocked": false,
+          "widgetType": "image", "settings": { "image": { "url": "", "id": "" } }, "elements": [] },
+        { "id": "i5j6k7l8", "elType": "widget", "isInner": false, "isLocked": false,
+          "widgetType": "nav-menu", "settings": { "layout": "horizontal" }, "elements": [] }
+      ]
+    }
+  ]
 }
 ```
+
+**Import path:** Elementor → Templates → Theme Builder → Header (or Footer) → Add New → Import → set display condition to "Entire Site"
 
 ---
 
@@ -483,13 +559,19 @@ Page
 
 ## Container Settings Quick Reference
 
-| Need | How to solve (no nesting) |
-|------|--------------------------|
-| Side-by-side items | Direction → Row, add widgets directly |
-| Centered content | align-items: center, justify-content: center |
-| Two-column layout | Grid (2 cols) or Row + flex-grow on widgets |
-| Constrained width | `.section-narrow` or `.section-narrow-xs` class |
-| Full bleed background | Background on container + `.section-full` class |
+| Need | JSON settings |
+|------|--------------|
+| Flex row, space-between | `flex_justify_content: "space-between"`, `flex_align_items: "center"` |
+| Flex column, stacked | `flex_direction: "column"`, `flex_gap: {column:"0",row:"16",...}` |
+| 2-col grid | `container_type:"grid"`, `grid_columns_grid:{unit:"fr",size:2,sizes:[]}` |
+| 3-col grid | `container_type:"grid"`, `grid_columns_grid:{unit:"fr",size:3,sizes:[]}` |
+| Grid gap | `grid_gaps: {column:"32",row:"32",isLinked:false,unit:"px"}` |
+| Flex gap | `flex_gap: {column:"32",row:"0",isLinked:false,unit:"px"}` |
+| CSS spacing classes | `css_classes: "section-xl"` (NOT `custom_css_classes`) |
+| Solid background | `background_background:"classic"`, `background_color:"#hex"` |
+| Widget in grid cell | `grid_column:"1"`, `grid_row:"1"` on the widget settings |
+| Widget spanning cells | `grid_column:"1 / span 2"`, `grid_row:"1 / span 3"` |
+| Inner grouping | `isInner: true` container — only when multiple widgets must be grouped in one grid cell |
 
 ---
 

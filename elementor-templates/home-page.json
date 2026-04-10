@@ -1,0 +1,2115 @@
+{
+  "version": "0.4",
+  "title": "AI4TEACHERS - Home",
+  "type": "page",
+  "page_settings": {
+    "hide_title": "yes",
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "46e5bee4",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-hero section-offset",
+        "container_type": "grid",
+        "grid_columns_responsive": "custom",
+        "grid_template_columns_custom": "1fr 1fr",
+        "align_items": "center",
+        "column_gap": {
+          "unit": "px",
+          "size": 64
+        },
+        "background_background": "gradient",
+        "background_color": "#EDF3FB",
+        "background_color_b": "#EEF4FB",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 155
+        }
+      },
+      "elements": [
+        {
+          "id": "06ebb355",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<div style='display:inline-flex;align-items:center;gap:8px;background:rgba(244,166,35,0.1);border:1px solid rgba(244,166,35,0.3);color:#C47D0E;padding:6px 16px;border-radius:100px;font-size:12px;font-weight:700;font-family:Manrope,sans-serif;letter-spacing:0.06em;text-transform:uppercase'>✦ Erasmus+ · 2025–2027</div>",
+            "_grid_column": "1",
+            "_grid_row": "1",
+            "_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "b5c4c1ae",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "heading",
+          "settings": {
+            "title": "Rethinking Teaching<br>in the <span style='color:#F4A623'>Age of AI</span>",
+            "header_size": "h1",
+            "title_color": "#1A5276",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_weight": "800",
+            "typography_font_size": {
+              "unit": "vw",
+              "size": 3.2
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 42
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 32
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.1
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.03
+            },
+            "_grid_column": "1",
+            "_grid_row": "2"
+          },
+          "elements": []
+        },
+        {
+          "id": "1465498e",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>AI4TEACHERS equips educators with the AI literacy, tools, and confidence to transform classroom learning — through a free MOOC, a practical Handbook, and cross-national collaboration.</p>",
+            "text_color": "#5A6070",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 17
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.8
+            },
+            "_grid_column": "1",
+            "_grid_row": "3"
+          },
+          "elements": []
+        },
+        {
+          "id": "3e91e574",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "gap": {
+              "unit": "px",
+              "column": "16",
+              "row": "0"
+            },
+            "_grid_column": "1",
+            "_grid_row": "4"
+          },
+          "elements": [
+            {
+              "id": "84de5c8b",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "button",
+              "settings": {
+                "text": "Explore the MOOC →",
+                "link": {
+                  "url": "#results"
+                },
+                "button_type": "info",
+                "background_color": "#F4A623",
+                "button_text_color": "#FFFFFF",
+                "typography_font_family": "Manrope",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": 14,
+                  "right": 32,
+                  "bottom": 14,
+                  "left": 32,
+                  "isLinked": false
+                },
+                "hover_animation": "grow"
+              },
+              "elements": []
+            },
+            {
+              "id": "165225f5",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "button",
+              "settings": {
+                "text": "Learn More",
+                "link": {
+                  "url": "#about"
+                },
+                "background_color": "transparent",
+                "button_text_color": "#5A6070",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 2,
+                  "right": 2,
+                  "bottom": 2,
+                  "left": 2,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "typography_font_family": "Manrope",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": 14,
+                  "right": 32,
+                  "bottom": 14,
+                  "left": 32,
+                  "isLinked": false
+                },
+                "border_color_hover": "#2E86C1",
+                "button_text_color_hover": "#1A5276"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "048a8f82",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<div style='display:flex;gap:44px;padding-top:36px;border-top:1px solid #DDE3EF;margin-top:8px'><div><div style='font-family:Manrope,sans-serif;font-size:33px;font-weight:800;color:#1A5276;line-height:1'>6</div><div style='font-size:13px;color:#5A6070;margin-top:5px'>MOOC Modules</div></div><div><div style='font-family:Manrope,sans-serif;font-size:33px;font-weight:800;color:#1A5276;line-height:1'>300+</div><div style='font-size:13px;color:#5A6070;margin-top:5px'>Students Reached</div></div><div><div style='font-family:Manrope,sans-serif;font-size:33px;font-weight:800;color:#1A5276;line-height:1'>5</div><div style='font-size:13px;color:#5A6070;margin-top:5px'>Partner Countries</div></div></div>",
+            "_grid_column": "1",
+            "_grid_row": "5"
+          },
+          "elements": []
+        },
+        {
+          "id": "0d4f99f4",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "url": "REPLACE_WITH_FREEPIK_IMAGE_URL",
+              "id": ""
+            },
+            "image_size": "full",
+            "width": {
+              "unit": "%",
+              "size": 100
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": 20,
+              "right": 20,
+              "bottom": 20,
+              "left": 20,
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "color": "rgba(26,82,118,0.2)",
+              "blur": 70,
+              "spread": 0,
+              "horizontal": 0,
+              "vertical": 28
+            },
+            "hover_animation": "grow",
+            "_grid_column": "2",
+            "_grid_row": "1 / span 5",
+            "align": "center"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "ae30a151",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-xl",
+        "container_type": "grid",
+        "grid_columns_responsive": "custom",
+        "grid_template_columns_custom": "1fr 1fr",
+        "align_items": "center",
+        "column_gap": {
+          "unit": "px",
+          "size": 80
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#DDE3EF"
+      },
+      "elements": [
+        {
+          "id": "35e64cb4",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#2E86C1;margin-bottom:14px'>About the Project</p>",
+            "_grid_column": "1",
+            "_grid_row": "1"
+          },
+          "elements": []
+        },
+        {
+          "id": "031c4189",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "heading",
+          "settings": {
+            "title": "AI Literacy for Every Educator",
+            "header_size": "h2",
+            "title_color": "#1A5276",
+            "typography_font_family": "Manrope",
+            "typography_font_weight": "800",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 38
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 30
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.025
+            },
+            "_grid_column": "1",
+            "_grid_row": "2",
+            "_animation": "fadeInUp",
+            "_animation_delay": 100
+          },
+          "elements": []
+        },
+        {
+          "id": "f005fdac",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>The AI4TEACHERS project aims to enhance AI literacy among educators, equipping them with the skills and knowledge necessary to integrate AI tools effectively into their teaching practices.</p><p style='margin-top:20px'>Through a Massive Open Online Course (MOOC), teachers will gain insights into the latest research on AI in education, the ethical implications of AI use, and its potential to transform pedagogy.</p><p style='margin-top:20px'>The project will also develop a comprehensive AI4TEACHERS Handbook, offering ready-to-use, cross-curricular teaching materials that leverage AI tools to enhance classroom learning.</p>",
+            "text_color": "#5A6070",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 15
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.85
+            },
+            "_grid_column": "1",
+            "_grid_row": "3",
+            "_animation": "fadeInUp",
+            "_animation_delay": 200
+          },
+          "elements": []
+        },
+        {
+          "id": "4791c5b6",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "url": "REPLACE_WITH_FREEPIK_CLASSROOM_IMAGE",
+              "id": ""
+            },
+            "image_size": "full",
+            "border_radius": {
+              "unit": "px",
+              "top": 20,
+              "right": 20,
+              "bottom": 20,
+              "left": 20,
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "color": "rgba(26,82,118,0.14)",
+              "blur": 60,
+              "spread": 0,
+              "horizontal": 0,
+              "vertical": 20
+            },
+            "hover_animation": "grow",
+            "_grid_column": "2",
+            "_grid_row": "1 / span 3"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "6720fc48",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-xl",
+        "background_background": "classic",
+        "background_color": "#1A5276",
+        "gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "56"
+        }
+      },
+      "elements": [
+        {
+          "id": "370b3949",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "16"
+            }
+          },
+          "elements": [
+            {
+              "id": "17afd95d",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.6)'>Our Objectives</p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "dc235cb3",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "What We Set Out to Achieve",
+                "header_size": "h2",
+                "title_color": "#FFFFFF",
+                "typography_font_family": "Manrope",
+                "typography_font_weight": "800",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.025
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "58530410",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "container_type": "grid",
+            "grid_columns_responsive": "custom",
+            "grid_template_columns_custom": "1fr 1fr",
+            "gap": {
+              "unit": "px",
+              "column": "24",
+              "row": "24"
+            }
+          },
+          "elements": [
+            {
+              "id": "c3eead96",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:36px;transition:all 0.25s'><div style='font-family:Manrope,sans-serif;font-size:44px;font-weight:900;color:#F4A623;opacity:0.45;line-height:1;margin-bottom:16px'>01</div><p style='color:rgba(255,255,255,0.82);line-height:1.75;font-size:15px'>Promote AI literacy to teachers through continuing professional development to achieve their digital transformation and be in sync with AI progress.</p></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 100
+              },
+              "elements": []
+            },
+            {
+              "id": "a443e46e",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:36px'><div style='font-family:Manrope,sans-serif;font-size:44px;font-weight:900;color:#F4A623;opacity:0.45;line-height:1;margin-bottom:16px'>02</div><p style='color:rgba(255,255,255,0.82);line-height:1.75;font-size:15px'>Forward the use of AI tools in the classroom to help children understand their capabilities as supporting tools in the learning process.</p></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 200
+              },
+              "elements": []
+            },
+            {
+              "id": "43652c10",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:36px'><div style='font-family:Manrope,sans-serif;font-size:44px;font-weight:900;color:#F4A623;opacity:0.45;line-height:1;margin-bottom:16px'>03</div><p style='color:rgba(255,255,255,0.82);line-height:1.75;font-size:15px'>Make learning more engaging, creative and motivating through AI to improve learning outcomes across all subjects and age groups.</p></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 300
+              },
+              "elements": []
+            },
+            {
+              "id": "ff1a9efe",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:36px'><div style='font-family:Manrope,sans-serif;font-size:44px;font-weight:900;color:#F4A623;opacity:0.45;line-height:1;margin-bottom:16px'>04</div><p style='color:rgba(255,255,255,0.82);line-height:1.75;font-size:15px'>Convince decision-makers of the importance of AI in education and include it in their policy agendas to bring lasting systemic change.</p></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 400
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4b97a0c",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-xl",
+        "background_background": "classic",
+        "background_color": "#F8FAFF",
+        "gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "56"
+        }
+      },
+      "elements": [
+        {
+          "id": "9af91ec9",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "16"
+            },
+            "_element_width": "initial",
+            "_element_custom_width": {
+              "unit": "px",
+              "size": 600
+            }
+          },
+          "elements": [
+            {
+              "id": "a66e8807",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#2E86C1'>Who It's For</p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "cde54176",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Target Groups",
+                "header_size": "h2",
+                "title_color": "#1A5276",
+                "typography_font_family": "Manrope",
+                "typography_font_weight": "800",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.025
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "dfd10a1e",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='color:#5A6070;line-height:1.8'>AI4TEACHERS is designed to benefit a broad ecosystem of educational stakeholders across all five partner countries.</p>",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "a0bf30dd",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "container_type": "grid",
+            "grid_columns_responsive": "custom",
+            "grid_template_columns_custom": "1fr 1fr 1fr",
+            "gap": {
+              "unit": "px",
+              "column": "24",
+              "row": "24"
+            }
+          },
+          "elements": [
+            {
+              "id": "beff62a7",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "emoji",
+                  "value": "👩‍🏫"
+                },
+                "title_text": "Primary School Teachers",
+                "description_text": "Will learn to integrate AI into teaching, classroom management, and daily practice. They participate in the MOOC and pilot-test materials.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 12,
+                  "right": 12,
+                  "bottom": 12,
+                  "left": 12,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 16,
+                  "right": 16,
+                  "bottom": 16,
+                  "left": 16,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 32,
+                  "right": 32,
+                  "bottom": 32,
+                  "left": 32,
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "_animation": "fadeInUp",
+                "_animation_delay": 100,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "a89c0e61",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "emoji",
+                  "value": "🏫"
+                },
+                "title_text": "School Leaders",
+                "description_text": "Will understand AI's benefits and support integration through investments in resources and teacher training across their institutions.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 12,
+                  "right": 12,
+                  "bottom": 12,
+                  "left": 12,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 16,
+                  "right": 16,
+                  "bottom": 16,
+                  "left": 16,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 32,
+                  "right": 32,
+                  "bottom": 32,
+                  "left": 32,
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "_animation": "fadeInUp",
+                "_animation_delay": 200,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "849d7bf3",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "emoji",
+                  "value": "🏛️"
+                },
+                "title_text": "Decision-Makers",
+                "description_text": "Encouraged to promote AI in formal education systems and integrate project outcomes into regional and national educational policy.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 12,
+                  "right": 12,
+                  "bottom": 12,
+                  "left": 12,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 16,
+                  "right": 16,
+                  "bottom": 16,
+                  "left": 16,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 32,
+                  "right": 32,
+                  "bottom": 32,
+                  "left": 32,
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "_animation": "fadeInUp",
+                "_animation_delay": 300,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "dabac8fe",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "emoji",
+                  "value": "🎒"
+                },
+                "title_text": "Students",
+                "description_text": "As final beneficiaries, they engage in AI-supported learning and help improve materials through their direct feedback.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 12,
+                  "right": 12,
+                  "bottom": 12,
+                  "left": 12,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 16,
+                  "right": 16,
+                  "bottom": 16,
+                  "left": 16,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 32,
+                  "right": 32,
+                  "bottom": 32,
+                  "left": 32,
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "_animation": "fadeInUp",
+                "_animation_delay": 200,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "b9da934a",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "emoji",
+                  "value": "📚"
+                },
+                "title_text": "Teacher Trainers",
+                "description_text": "Will use the MOOC and Handbook to replicate and expand AI training, strengthening teachers' professional development networks.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 12,
+                  "right": 12,
+                  "bottom": 12,
+                  "left": 12,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 16,
+                  "right": 16,
+                  "bottom": 16,
+                  "left": 16,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 32,
+                  "right": 32,
+                  "bottom": 32,
+                  "left": 32,
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "_animation": "fadeInUp",
+                "_animation_delay": 300,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "81db52f3",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "emoji",
+                  "value": "🌐"
+                },
+                "title_text": "Educational Organisations",
+                "description_text": "Through dissemination activities, they will be encouraged to adopt and promote the project's results across the wider sector.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 12,
+                  "right": 12,
+                  "bottom": 12,
+                  "left": 12,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 16,
+                  "right": 16,
+                  "bottom": 16,
+                  "left": 16,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 32,
+                  "right": 32,
+                  "bottom": 32,
+                  "left": 32,
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "_animation": "fadeInUp",
+                "_animation_delay": 400,
+                "hover_animation": "float"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "812ec23c",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-xl",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#DDE3EF",
+        "gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "56"
+        }
+      },
+      "elements": [
+        {
+          "id": "c1eb2878",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "12"
+            }
+          },
+          "elements": [
+            {
+              "id": "16566fc8",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#2E86C1'>Project Results</p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "3b645940",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "What We're Building",
+                "header_size": "h2",
+                "title_color": "#1A5276",
+                "typography_font_family": "Manrope",
+                "typography_font_weight": "800",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.025
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ff07e247",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "container_type": "grid",
+            "grid_columns_responsive": "custom",
+            "grid_template_columns_custom": "1fr 1fr",
+            "gap": {
+              "unit": "px",
+              "column": "32",
+              "row": "32"
+            }
+          },
+          "elements": [
+            {
+              "id": "b37443c9",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-regular",
+                  "value": "fa fa-book"
+                },
+                "title_text": "AI4TEACHERS MOOC",
+                "description_text": "A 6-module Massive Open Online Course designed to support blended teacher training. Each module includes video tutorials and support documents, helping educators become genuinely AI literate.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.75
+                },
+                "icon_color": "#1A5276",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 13,
+                  "right": 13,
+                  "bottom": 13,
+                  "left": 13,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 20,
+                  "right": 20,
+                  "bottom": 20,
+                  "left": 20,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 40,
+                  "right": 40,
+                  "bottom": 40,
+                  "left": 40,
+                  "isLinked": true
+                },
+                "border_top_color": "#2E86C1",
+                "_animation": "fadeInUp",
+                "_animation_delay": 100,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "2178eef4",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-regular",
+                  "value": "fa fa-file-alt"
+                },
+                "title_text": "AI4TEACHERS Handbook",
+                "description_text": "A comprehensive handbook providing ready-to-use cross-curricular and subject-specific teaching materials incorporating AI tools — including lesson plans, AI-driven resources, and best practices.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.75
+                },
+                "icon_color": "#1A5276",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 13,
+                  "right": 13,
+                  "bottom": 13,
+                  "left": 13,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 20,
+                  "right": 20,
+                  "bottom": 20,
+                  "left": 20,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 40,
+                  "right": 40,
+                  "bottom": 40,
+                  "left": 40,
+                  "isLinked": true
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 200,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "55bcee3b",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-regular",
+                  "value": "fa fa-users"
+                },
+                "title_text": "Training Activity (LTTA)",
+                "description_text": "A 3-day Learning, Teaching and Training Activity held in Cyprus, training 5 teachers/school leaders per partner (20 total) with practical hands-on AI integration sessions.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.75
+                },
+                "icon_color": "#1A5276",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 13,
+                  "right": 13,
+                  "bottom": 13,
+                  "left": 13,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 20,
+                  "right": 20,
+                  "bottom": 20,
+                  "left": 20,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 40,
+                  "right": 40,
+                  "bottom": 40,
+                  "left": 40,
+                  "isLinked": true
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 300,
+                "hover_animation": "float"
+              },
+              "elements": []
+            },
+            {
+              "id": "af80c597",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-regular",
+                  "value": "fa fa-flask"
+                },
+                "title_text": "Local Pilot Tests",
+                "description_text": "MOOC content and Handbook activities pilot tested by trained teachers with more than 300 children across partner countries, generating direct feedback for continuous improvement.",
+                "title_color": "#1A5276",
+                "description_color": "#5A6070",
+                "title_typography_font_family": "Manrope",
+                "title_typography_font_weight": "700",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.75
+                },
+                "icon_color": "#1A5276",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "icon_padding": {
+                  "unit": "px",
+                  "top": 13,
+                  "right": 13,
+                  "bottom": 13,
+                  "left": 13,
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": 20,
+                  "right": 20,
+                  "bottom": 20,
+                  "left": 20,
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "#DDE3EF",
+                "_padding": {
+                  "unit": "px",
+                  "top": 40,
+                  "right": 40,
+                  "bottom": 40,
+                  "left": 40,
+                  "isLinked": true
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 400,
+                "hover_animation": "float"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af45afe3",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-xl",
+        "background_background": "classic",
+        "background_color": "#F8FAFF",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#DDE3EF",
+        "gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "48"
+        }
+      },
+      "elements": [
+        {
+          "id": "960134bb",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "12"
+            }
+          },
+          "elements": [
+            {
+              "id": "2a90bf75",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#2E86C1'>The Consortium</p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "5db428e0",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Our Partners",
+                "header_size": "h2",
+                "title_color": "#1A5276",
+                "typography_font_family": "Manrope",
+                "typography_font_weight": "800",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.025
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "8d2756ed",
+          "elType": "container",
+          "isInner": true,
+          "isLocked": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "container_type": "grid",
+            "grid_columns_responsive": "custom",
+            "grid_template_columns_custom": "repeat(5, 1fr)",
+            "gap": {
+              "unit": "px",
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "4b866aaf",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #DDE3EF;border-radius:14px;padding:32px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;transition:all 0.25s'><div style='font-size:32px'>🇭🇺</div><div style='font-family:Manrope,sans-serif;font-weight:700;font-size:13px;color:#1A5276;letter-spacing:0.02em'>Hungary</div><div style='width:80px;height:32px;background:#DDE3EF;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#5A6070'>Logo</div><div style='font-size:11px;color:#5A6070'>Lead Partner</div></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 100
+              },
+              "elements": []
+            },
+            {
+              "id": "740feeba",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #DDE3EF;border-radius:14px;padding:32px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;transition:all 0.25s'><div style='font-size:32px'>🇬🇷</div><div style='font-family:Manrope,sans-serif;font-weight:700;font-size:13px;color:#1A5276;letter-spacing:0.02em'>Greece</div><div style='width:80px;height:32px;background:#DDE3EF;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#5A6070'>Logo</div><div style='font-size:11px;color:#5A6070'>Partner Organisation</div></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 200
+              },
+              "elements": []
+            },
+            {
+              "id": "3b8c4547",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #DDE3EF;border-radius:14px;padding:32px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;transition:all 0.25s'><div style='font-size:32px'>🇧🇬</div><div style='font-family:Manrope,sans-serif;font-weight:700;font-size:13px;color:#1A5276;letter-spacing:0.02em'>Bulgaria</div><div style='width:80px;height:32px;background:#DDE3EF;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#5A6070'>Logo</div><div style='font-size:11px;color:#5A6070'>Partner Organisation</div></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 300
+              },
+              "elements": []
+            },
+            {
+              "id": "8f9fc4d4",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #DDE3EF;border-radius:14px;padding:32px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;transition:all 0.25s'><div style='font-size:32px'>🇵🇱</div><div style='font-family:Manrope,sans-serif;font-weight:700;font-size:13px;color:#1A5276;letter-spacing:0.02em'>Poland</div><div style='width:80px;height:32px;background:#DDE3EF;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#5A6070'>Logo</div><div style='font-size:11px;color:#5A6070'>Partner Organisation</div></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 400
+              },
+              "elements": []
+            },
+            {
+              "id": "3d4438fc",
+              "elType": "widget",
+              "isInner": false,
+              "isLocked": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #DDE3EF;border-radius:14px;padding:32px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;transition:all 0.25s'><div style='font-size:32px'>🇪🇸</div><div style='font-family:Manrope,sans-serif;font-weight:700;font-size:13px;color:#1A5276;letter-spacing:0.02em'>Spain</div><div style='width:80px;height:32px;background:#DDE3EF;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#5A6070'>Logo</div><div style='font-size:11px;color:#5A6070'>Partner Organisation</div></div>",
+                "_animation": "fadeInUp",
+                "_animation_delay": 500
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23596dd1",
+      "elType": "container",
+      "isInner": false,
+      "isLocked": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css_classes": "section-xl",
+        "container_type": "grid",
+        "grid_columns_responsive": "custom",
+        "grid_template_columns_custom": "1fr 1fr",
+        "align_items": "start",
+        "column_gap": {
+          "unit": "px",
+          "size": 80
+        },
+        "background_background": "gradient",
+        "background_color": "#1A5276",
+        "background_color_b": "#0F3557",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        }
+      },
+      "elements": [
+        {
+          "id": "bf0dd5fd",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.6)'>Get in Touch</p>",
+            "_grid_column": "1",
+            "_grid_row": "1"
+          },
+          "elements": []
+        },
+        {
+          "id": "161aac7d",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "heading",
+          "settings": {
+            "title": "Let's Connect",
+            "header_size": "h2",
+            "title_color": "#FFFFFF",
+            "typography_font_family": "Manrope",
+            "typography_font_weight": "800",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 38
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 30
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.025
+            },
+            "_grid_column": "1",
+            "_grid_row": "2"
+          },
+          "elements": []
+        },
+        {
+          "id": "cf9258b6",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:rgba(255,255,255,0.75);line-height:1.8'>Interested in AI4TEACHERS? Whether you're a teacher, school leader, researcher, or policymaker — we'd love to hear from you.</p>",
+            "typography_font_family": "Inter",
+            "_grid_column": "1",
+            "_grid_row": "3"
+          },
+          "elements": []
+        },
+        {
+          "id": "32e65a9c",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "icon-list",
+          "settings": {
+            "icon_list": [
+              {
+                "text": "contact@ai4teachers.eu (placeholder)",
+                "selected_icon": {
+                  "library": "fa-solid",
+                  "value": "fas fa-envelope"
+                },
+                "link": {
+                  "url": "mailto:contact@ai4teachers.eu"
+                },
+                "_id": "406c1417"
+              },
+              {
+                "text": "Project Period: Nov 2025 – Apr 2027",
+                "selected_icon": {
+                  "library": "fa-solid",
+                  "value": "fas fa-calendar"
+                },
+                "link": {
+                  "url": ""
+                },
+                "_id": "fc98caab"
+              },
+              {
+                "text": "Grant: 2025–1–HU01–KA210–SCH–C16B82C9",
+                "selected_icon": {
+                  "library": "fa-solid",
+                  "value": "fas fa-file-contract"
+                },
+                "link": {
+                  "url": ""
+                },
+                "_id": "79ec370b"
+              }
+            ],
+            "space_between": {
+              "unit": "px",
+              "size": 16
+            },
+            "icon_color": "#F4A623",
+            "text_color": "rgba(255,255,255,0.8)",
+            "text_typography_font_family": "Inter",
+            "text_typography_font_size": {
+              "unit": "px",
+              "size": 14
+            },
+            "_grid_column": "1",
+            "_grid_row": "4"
+          },
+          "elements": []
+        },
+        {
+          "id": "8bdc0ee3",
+          "elType": "widget",
+          "isInner": false,
+          "isLocked": false,
+          "widgetType": "form",
+          "settings": {
+            "form_name": "AI4TEACHERS Contact Form",
+            "form_fields": [
+              {
+                "field_type": "text",
+                "field_label": "First Name",
+                "placeholder": "Maria",
+                "width": "50",
+                "required": "true",
+                "_id": "723e4805"
+              },
+              {
+                "field_type": "text",
+                "field_label": "Last Name",
+                "placeholder": "García",
+                "width": "50",
+                "required": "true",
+                "_id": "72360514"
+              },
+              {
+                "field_type": "email",
+                "field_label": "Email Address",
+                "placeholder": "maria@school.es",
+                "width": "100",
+                "required": "true",
+                "_id": "7cdaacc5"
+              },
+              {
+                "field_type": "select",
+                "field_label": "I am a…",
+                "width": "100",
+                "field_options": "Teacher\nSchool Leader\nDecision-Maker / Policy\nResearcher\nOther",
+                "_id": "152e7738"
+              },
+              {
+                "field_type": "textarea",
+                "field_label": "Message",
+                "placeholder": "I'm interested in the MOOC and would like to...",
+                "width": "100",
+                "rows": "5",
+                "required": "true",
+                "_id": "34bc1364"
+              }
+            ],
+            "submit_actions": [
+              "email"
+            ],
+            "button_text": "Send Message →",
+            "button_background_color": "#1A5276",
+            "button_text_color": "#FFFFFF",
+            "button_typography_font_family": "Manrope",
+            "button_typography_font_weight": "700",
+            "button_border_radius": {
+              "unit": "px",
+              "top": 8,
+              "right": 8,
+              "bottom": 8,
+              "left": 8,
+              "isLinked": true
+            },
+            "button_width": "100%",
+            "label_typography_font_family": "Manrope",
+            "label_typography_font_weight": "600",
+            "label_typography_font_size": {
+              "unit": "px",
+              "size": 12
+            },
+            "label_color": "#5A6070",
+            "field_border_color": "#DDE3EF",
+            "field_border_focus_color": "#2E86C1",
+            "field_border_radius": {
+              "unit": "px",
+              "top": 8,
+              "right": 8,
+              "bottom": 8,
+              "left": 8,
+              "isLinked": true
+            },
+            "field_padding": {
+              "unit": "px",
+              "top": 12,
+              "right": 16,
+              "bottom": 12,
+              "left": 16,
+              "isLinked": false
+            },
+            "row_gap": {
+              "unit": "px",
+              "size": 16
+            },
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": 20,
+              "right": 20,
+              "bottom": 20,
+              "left": 20,
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": 40,
+              "right": 40,
+              "bottom": 40,
+              "left": 40,
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "color": "rgba(0,0,0,0.2)",
+              "blur": 60,
+              "spread": 0,
+              "horizontal": 0,
+              "vertical": 24
+            },
+            "_grid_column": "2",
+            "_grid_row": "1 / span 5",
+            "_animation": "fadeInRight",
+            "_animation_delay": 200
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

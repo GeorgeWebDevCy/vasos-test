@@ -1,0 +1,9 @@
+.env
+elementor/
+elementor-pro/
+*.xlsx
+*.jpeg
+*.jpg
+*.png
+.playwright-mcp/
+.claude/

@@ -5,13 +5,25 @@
   "page_settings": {},
   "content": [
     {
-      "id": "a912eb78",
+      "id": "ab4205ea",
       "elType": "container",
       "isInner": false,
       "isLocked": false,
       "settings": {
+        "container_type": "flex",
         "content_width": "full",
+        "flex_direction": "row",
         "css_classes": "section-m",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "80",
+          "bottom": "80",
+          "left": "80",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#0D1F35",
         "flex_justify_content": "space-between",
         "flex_align_items": "flex-start",
         "flex_wrap": "wrap",
@@ -20,17 +32,16 @@
           "row": "40",
           "isLinked": false,
           "unit": "px"
-        },
-        "background_background": "classic",
-        "background_color": "#0D1F35"
+        }
       },
       "elements": [
         {
-          "id": "168e30d8",
+          "id": "262ac3ca",
           "elType": "container",
           "isInner": true,
           "isLocked": false,
           "settings": {
+            "container_type": "flex",
             "content_width": "full",
             "flex_direction": "column",
             "flex_gap": {
@@ -38,15 +49,17 @@
               "row": "16",
               "isLinked": false,
               "unit": "px"
-            }
+            },
+            "_flex_size": "custom",
+            "_flex_grow": 2,
+            "_flex_shrink": 1
           },
           "elements": [
             {
-              "id": "93bdbc82",
+              "id": "2ce23967",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "image",
               "settings": {
                 "image": {
                   "url": "",
@@ -58,27 +71,29 @@
                   "height": ""
                 }
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "image"
             },
             {
-              "id": "544d258e",
+              "id": "c04919ff",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "text-editor",
               "settings": {
-                "editor": "<p>Rethinking teaching and learning in the age of artificial intelligence. An Erasmus+ small-scale partnership project running 2025–2027.</p>"
+                "editor": "<p>Rethinking teaching and learning in the age of AI. An Erasmus+ project 2025–2027.</p>"
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "text-editor"
             }
           ]
         },
         {
-          "id": "3d557ec3",
+          "id": "7a99955f",
           "elType": "container",
           "isInner": true,
           "isLocked": false,
           "settings": {
+            "container_type": "flex",
             "content_width": "full",
             "flex_direction": "column",
             "flex_gap": {
@@ -86,15 +101,15 @@
               "row": "12",
               "isLinked": false,
               "unit": "px"
-            }
+            },
+            "_flex_size": "grow"
           },
           "elements": [
             {
-              "id": "dd1ea4fd",
+              "id": "fd7dc287",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "heading",
               "settings": {
                 "title": "Project",
                 "header_size": "h6",
@@ -113,43 +128,43 @@
                   "size": 0.1
                 }
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "heading"
             },
             {
-              "id": "8f87cce7",
+              "id": "d1f960b0",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "icon-list",
               "settings": {
                 "icon_list": [
                   {
+                    "_id": "1b3d21de",
                     "text": "About",
                     "link": {
                       "url": "#about"
-                    },
-                    "_id": "40092ee6"
+                    }
                   },
                   {
+                    "_id": "fdaae34b",
                     "text": "Objectives",
                     "link": {
                       "url": "#objectives"
-                    },
-                    "_id": "e8c27b92"
+                    }
                   },
                   {
+                    "_id": "f0c5f236",
                     "text": "Results",
                     "link": {
                       "url": "#results"
-                    },
-                    "_id": "2efd226b"
+                    }
                   },
                   {
+                    "_id": "25aca08b",
                     "text": "Partners",
                     "link": {
                       "url": "#partners"
-                    },
-                    "_id": "fe375567"
+                    }
                   }
                 ],
                 "space_between": {
@@ -159,16 +174,18 @@
                 "text_color": "rgba(255,255,255,0.5)",
                 "text_color_hover": "#FFFFFF"
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "icon-list"
             }
           ]
         },
         {
-          "id": "e07d171f",
+          "id": "2da0180b",
           "elType": "container",
           "isInner": true,
           "isLocked": false,
           "settings": {
+            "container_type": "flex",
             "content_width": "full",
             "flex_direction": "column",
             "flex_gap": {
@@ -176,15 +193,15 @@
               "row": "12",
               "isLinked": false,
               "unit": "px"
-            }
+            },
+            "_flex_size": "grow"
           },
           "elements": [
             {
-              "id": "cb4e6de4",
+              "id": "f551f8ea",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "heading",
               "settings": {
                 "title": "Resources",
                 "header_size": "h6",
@@ -203,43 +220,43 @@
                   "size": 0.1
                 }
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "heading"
             },
             {
-              "id": "d59b66ff",
+              "id": "dc030a9b",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "icon-list",
               "settings": {
                 "icon_list": [
                   {
+                    "_id": "124566f1",
                     "text": "MOOC",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "24688670"
+                    }
                   },
                   {
+                    "_id": "ab359953",
                     "text": "Handbook",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "8b84f44d"
+                    }
                   },
                   {
+                    "_id": "59661819",
                     "text": "News",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "7960dd30"
+                    }
                   },
                   {
+                    "_id": "fd60a6a0",
                     "text": "Downloads",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "a4bd02f5"
+                    }
                   }
                 ],
                 "space_between": {
@@ -249,16 +266,18 @@
                 "text_color": "rgba(255,255,255,0.5)",
                 "text_color_hover": "#FFFFFF"
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "icon-list"
             }
           ]
         },
         {
-          "id": "c1b69479",
+          "id": "7ba3c9a1",
           "elType": "container",
           "isInner": true,
           "isLocked": false,
           "settings": {
+            "container_type": "flex",
             "content_width": "full",
             "flex_direction": "column",
             "flex_gap": {
@@ -266,15 +285,15 @@
               "row": "12",
               "isLinked": false,
               "unit": "px"
-            }
+            },
+            "_flex_size": "grow"
           },
           "elements": [
             {
-              "id": "db78f960",
+              "id": "092b61f2",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "heading",
               "settings": {
                 "title": "Connect",
                 "header_size": "h6",
@@ -293,43 +312,43 @@
                   "size": 0.1
                 }
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "heading"
             },
             {
-              "id": "8094502e",
+              "id": "eac07d33",
               "elType": "widget",
               "isInner": false,
               "isLocked": false,
-              "widgetType": "icon-list",
               "settings": {
                 "icon_list": [
                   {
+                    "_id": "aac871f7",
                     "text": "Contact",
                     "link": {
                       "url": "#contact"
-                    },
-                    "_id": "8743209b"
+                    }
                   },
                   {
+                    "_id": "2e4b6efe",
                     "text": "Twitter / X",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "ce833f26"
+                    }
                   },
                   {
+                    "_id": "53cb513a",
                     "text": "LinkedIn",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "4b382dfa"
+                    }
                   },
                   {
+                    "_id": "6649d1ba",
                     "text": "Newsletter",
                     "link": {
                       "url": "#"
-                    },
-                    "_id": "ea81f063"
+                    }
                   }
                 ],
                 "space_between": {
@@ -339,54 +358,58 @@
                 "text_color": "rgba(255,255,255,0.5)",
                 "text_color_hover": "#FFFFFF"
               },
-              "elements": []
+              "elements": [],
+              "widgetType": "icon-list"
             }
           ]
         }
       ]
     },
     {
-      "id": "7830415a",
+      "id": "beaadb0d",
       "elType": "container",
       "isInner": false,
       "isLocked": false,
       "settings": {
+        "container_type": "flex",
         "content_width": "full",
+        "flex_direction": "row",
         "css_classes": "section-xxs",
-        "flex_justify_content": "space-between",
-        "flex_align_items": "center",
-        "flex_wrap": "wrap",
-        "flex_gap": {
-          "column": "0",
-          "row": "12",
-          "isLinked": false,
-          "unit": "px"
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "80",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": false
         },
         "background_background": "classic",
-        "background_color": "#08131F"
+        "background_color": "#08131F",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center"
       },
       "elements": [
         {
-          "id": "3118ea30",
+          "id": "c1c53841",
           "elType": "widget",
           "isInner": false,
           "isLocked": false,
-          "widgetType": "text-editor",
           "settings": {
             "editor": "<p>© 2025–2027 AI4TEACHERS Project. All rights reserved.</p>"
           },
-          "elements": []
+          "elements": [],
+          "widgetType": "text-editor"
         },
         {
-          "id": "b7ed5fa2",
+          "id": "ed2a1a67",
           "elType": "widget",
           "isInner": false,
           "isLocked": false,
-          "widgetType": "text-editor",
           "settings": {
-            "editor": "<p>Co-funded by the European Union · Erasmus+ Programme. Views and opinions expressed are those of the author(s) only.</p>"
+            "editor": "<p>Co-funded by the European Union · Erasmus+ Programme.</p>"
           },
-          "elements": []
+          "elements": [],
+          "widgetType": "text-editor"
         }
       ]
     }

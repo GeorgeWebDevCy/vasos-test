@@ -1,6 +1,6 @@
 ---
 name: elementor-wordpress
-description: Use when building, planning, or implementing WordPress pages with Elementor and Elementor Pro. Covers site intake, industry-specific design direction, Playwright-driven approval flow, importable JSON generation, DOM structure, layout rules, responsive design, navigation, and the fluid spacing system.
+description: Use when building, planning, or implementing WordPress pages with Elementor and Elementor Pro. Covers Hello Elementor theme setup, site intake, industry-specific design direction, Playwright-driven approval flow, importable JSON generation, DOM structure, layout rules, responsive design, navigation, and the fluid spacing system.
 ---
 
 # Elementor WordPress Builder
@@ -33,16 +33,78 @@ Paste the full contents of `SKILL.md` at the start of your conversation as a sys
 
 ---
 
+## Automation Helpers
+
+If a helper script is needed for this workflow, keep it in `scripts/` next to this `SKILL.md` so it stays part of the skill instead of turning into a forgotten repo-local one-off.
+
+Run these from the **repo root**, not from inside the skill folder.
+
+### Included helpers
+
+- `skills/elementor-wordpress/scripts/push_elementor_json.py`
+  - Purpose: push a local Elementor JSON file directly into a live Elementor document through Elementor's authenticated `save_builder` AJAX flow
+  - Use when: the JSON is ready, browser import steps are flaky or slow, or you need to update the actual live site reliably
+  - Safety: automatically backs up the current live Elementor document to `output/elementor/` before saving
+  - Example:
+    ```bash
+    python skills/elementor-wordpress/scripts/push_elementor_json.py elementor-templates/home-page.json "https://example.com/wp-admin/post.php?post=123&action=elementor"
+    ```
+
+- `skills/elementor-wordpress/scripts/sync_approved_homepage.js`
+  - Purpose: project-specific patch helper for the current AI4TEACHERS homepage/footer JSON
+  - Use when: the approved mockup is already known and the local JSON needs repeated structured corrections before pushing live
+  - Example:
+    ```bash
+    node skills/elementor-wordpress/scripts/sync_approved_homepage.js
+    ```
+
+### Rule for future builds
+
+If repeated JSON corrections are needed for a specific project or page:
+
+1. create a dedicated helper script in `skills/elementor-wordpress/scripts/`
+2. name it clearly for the page or purpose
+3. make it patch the local JSON deterministically
+4. push the result with `push_elementor_json.py`
+5. rerun Step 8 verification after every live push
+
+Do not leave critical live-sync logic only in chat memory.
+
+---
+
 ## The Build Flow (follow in order, no skipping)
 
 ```
-Step 1: Site Intake       → ask questions, read content file
-Step 2: Design Direction  → propose 3 industry-specific styles, user picks one
-Step 3: Page Planning     → agree on pages + section structure per page
-Step 4: Section-by-section preview → render HTML mockup → Playwright → approve or redo
-Step 5: JSON Generation   → build importable Elementor JSON for each approved page
-Step 6: Header + Footer   → build sitewide Theme Builder templates last
+Step 0: WordPress Baseline → install + activate Hello Elementor and Fluent Snippets first
+Step 1: Site Intake        → ask questions, read content file
+Step 2: Design Direction   → propose 3 industry-specific styles, user picks one
+Step 3: Page Planning      → agree on pages + section structure per page
+Step 4: Asset Finding      → source and approve images/icons from Freepik + Flaticon
+Step 5: Section-by-section preview → render HTML mockup → Playwright → approve or redo
+Step 6: JSON Generation    → build importable Elementor JSON for each approved page
+Step 7: Header + Footer    → build sitewide Theme Builder templates last
+Step 8: Final Verification → compare the live result to the approved plan and selected direction before handoff
 ```
+
+---
+
+## Step 0 — WordPress Baseline (REQUIRED)
+
+Before building any page, template, or import JSON:
+
+1. Install the **Hello Elementor** theme if it is not already installed.
+2. Activate **Hello Elementor** before editing pages or importing templates.
+3. Keep the site on **Hello Elementor** while using Elementor Theme Builder for the header and footer.
+4. For normal site pages, use the WordPress **Default** page template, not **Elementor Canvas**.
+5. Install and activate **Fluent Snippets** if it is not already installed.
+6. Create a Fluent Snippets CSS snippet named **Fuild Containers for Elementor with Clamp**, paste the Fluid Spacing System CSS from this skill into it, then **publish and activate** the snippet before previewing or importing templates.
+7. If the site's Primary/Header menu location is empty, create a WordPress menu named **Main Menu** and assign it before building the header template.
+
+Do **not** leave the site on a default block theme such as Twenty Twenty-Five when doing Elementor-driven page builds. Those themes inject their own header/footer and site chrome, which conflicts with Elementor Theme Builder output and makes previews/import verification misleading.
+
+If Elementor Pro is part of the requested build, verify both **Elementor** and **Elementor Pro** are active before continuing.
+
+Use **Elementor Canvas** only when the user explicitly wants a standalone chrome-free page with no theme header/footer.
 
 ---
 
@@ -139,15 +201,63 @@ Home
 
 Present this as a plan and ask for approval or adjustments before building anything.
 
+For navigation planning:
+
+- If this is a **one-page** site, define the section IDs that will be used as `Main Menu` custom links (for example `#about`, `#services`, `#contact`).
+- If this is a **multipage** site, define which real WordPress pages belong in `Main Menu`.
+- For a **one-page** site, the `Main Menu` order must follow the page from top to bottom.
+- For a **multipage** site, the `Main Menu` order must follow the agreed page priority and user journey.
+
 ---
 
-## Step 4 — Section Preview & Approval Loop
+## Step 4 — Asset Finding & Approval
+
+Before building section previews, identify what visual assets each page or section actually needs.
+
+If the user already approved a full-page mockup, local preview, or HTML file (for example `http://localhost:7700/full-site.html`), treat that approved mockup as the **source of truth** for:
+
+- image style
+- exact image choices or URLs already embedded in the mockup
+- icon treatment (for example emoji chips, number cards, flags, or a formal icon pack)
+- overall visual tone
+
+Do **not** reinterpret the visual direction with a different asset style unless the user explicitly asks for a new direction.
+
+### Required workflow
+
+1. For each page/section in the approved plan, decide whether it needs:
+   - a hero image
+   - a supporting section image
+   - a logo or brand mark
+   - a consistent icon set or pack
+2. Search for candidates from the approved sources:
+   - first check whether the approved mockup already contains the chosen image URLs or a clear visual treatment to follow
+   - **Freepik** for project-relevant real photos first
+   - only use illustrations or vectors if the user explicitly asks for that style
+   - **Flaticon** for icons or icon packs
+   - if the approved mockup does **not** use a formal icon pack, do not force one into the build
+3. Present the user with the best options before moving on:
+   - include the direct asset URL
+   - include the asset title
+   - note whether it is **Free** or **Premium**
+   - give a one-line reason it fits the approved design direction
+   - explain why it is relevant to the actual project, audience, or outcomes
+4. Get approval on the selected asset(s), then download them into the repo and note the chosen URL/filename alongside the page or section plan.
+5. Upload the approved images to the WordPress Media Library and place them in the relevant Elementor widgets/templates before handoff. Do not leave placeholder images in place.
+6. If a section does **not** need an image or icon, say that explicitly so the build stays intentional.
+
+Do not move to section previews until the required assets for that page are selected or intentionally omitted.
+
+---
+
+## Step 5 — Section Preview & Approval Loop
 
 Build and approve **one section at a time** across all pages before generating any JSON.
 
 ### For each section:
 
-1. **Build an HTML mockup** of the section using inline CSS that reflects the chosen design direction (colors, fonts, spacing, layout). Use placeholder text from the content file if available.
+1. **Build an HTML mockup** of the section using inline CSS that reflects the chosen design direction (colors, fonts, spacing, layout). Use the approved asset choices from Step 4 and placeholder text from the content file if needed.
+   - If the project calls for real photography, do **not** swap in illustrations, mascot art, or generic abstract tech graphics.
 
 2. **Serve and preview via Playwright:**
    - Write the section HTML to `d:/tmp/designs/[page-slug]-[section-name].html`
@@ -195,7 +305,63 @@ Build and approve **one section at a time** across all pages before generating a
 
 ---
 
-## Step 5 — Elementor JSON Generation
+## Step 8 — Final Verification (REQUIRED)
+
+Before handing off the site, verify that the **live WordPress result** still matches what was approved in:
+
+- **Step 2** → the selected design direction
+- **Step 3** → the approved page/section plan
+- **Step 4** → the approved images/icons
+- **Step 5** → the approved section previews
+
+Use **Playwright plus DOM/source checks**. Do not rely on Elementor editor previews alone.
+
+### Required verification workflow
+
+1. If an approved full-page mockup or local HTML exists, open the **approved mockup** and the **public live frontend** in Playwright at the same desktop and mobile widths.
+2. Capture screenshots of both the approved mockup and the live page(s).
+3. Create a **side-by-side visual comparison** image or note so the approved design and the live result can be checked directly.
+4. Treat the approved mockup as the structural source of truth for hero height, header composition, section count/order, whitespace rhythm, and footer density.
+5. Check that the **section order** on the live page matches the approved plan.
+6. Check that the **header, footer, and menu** are rendering on the live frontend, not just inside Elementor.
+7. Check that the **menu items and menu order** match the agreed navigation structure.
+8. For **one-page** sites:
+   - verify every `Main Menu` custom link points to a real section ID on the page
+   - verify the anchor order matches the top-to-bottom section flow
+9. For **multipage** sites:
+   - verify every `Main Menu` page link resolves correctly
+   - verify the menu order matches the approved page order
+10. Check that the live page still reflects the **selected visual direction**:
+   - same overall layout character
+   - same core color palette
+   - same typography direction
+   - same density/spacing rhythm
+11. Confirm the **approved images and icons** are the ones actually live:
+   - selected images are present on the public frontend, not Elementor placeholders
+   - the images are directly relevant to the project and its content, not generic stock filler
+   - if the user asked for real images, no illustration-style assets remain
+   - if an approved mockup exists, the live image choices and icon treatment match that approved mockup
+   - selected logos/icons are present in header/footer and key sections
+   - the icons match the actual concepts they represent
+   - no generic fallback icons were left in place where a specific icon set was chosen
+   - all visible images have appropriate ALT text
+12. Use DOM/source checks as needed to confirm:
+   - expected headings exist
+   - expected section IDs exist
+   - Fluent Snippets CSS is present
+   - Hello Elementor header/footer output is present
+   - any live JSON push helper scripts produced the expected frontend result
+13. If the live result does **not** match the approved plan/direction, fix it on the **live site** before handoff.
+14. After fixing, rerun the screenshots and visual comparison until the live site matches the approved result closely enough to hand off.
+15. Do not accept "roughly similar" when an approved mockup exists; keep iterating until the live page matches the approved structure, spacing, and density closely enough that the comparison reads as the same design.
+
+Do not call the build complete until this verification pass is done.
+
+Important: if a mismatch is found, do **not** stop after updating local JSON, local HTML, or the skill text. Apply the correction in WordPress / Elementor / Theme Builder / menus / snippets as needed so the **actual live site** reflects the approved build.
+
+---
+
+## Step 6 — Elementor JSON Generation
 
 Once all sections for a page are approved, generate the Elementor importable JSON.
 Save to `elementor-templates/[slug].json` in the repo. Generate via a Python script.
@@ -207,12 +373,28 @@ Save to `elementor-templates/[slug].json` in the repo. Generate via a Python scr
   "version": "0.4",
   "title": "AI4TEACHERS – Home",
   "type": "page",
-  "page_settings": { "hide_title": "yes", "template": "elementor_canvas" },
+  "page_settings": { "hide_title": "yes" },
   "content": [ /* array of container objects */ ]
 }
 ```
 
 **`type` values:** `"page"`, `"header"`, `"footer"`, `"section"`, `"popup"`
+
+For normal site pages, leave the page on the WordPress **Default** template so the Hello Elementor theme and Elementor Theme Builder header/footer can render correctly. Do **not** switch pages to **Elementor Canvas** unless the user explicitly asks for a headerless/footerless standalone page.
+
+If the local JSON is correct and the live Elementor page/template needs to be updated directly, use the skill helper:
+
+```bash
+python skills/elementor-wordpress/scripts/push_elementor_json.py elementor-templates/[slug].json "https://example.com/wp-admin/post.php?post=123&action=elementor"
+```
+
+Prefer this over brittle manual editor clicking when:
+
+- the target Elementor document is already known
+- the JSON has already been reviewed
+- the live site needs to match the local JSON exactly
+
+If the same page needs repeated structured corrections before each push, create or update a page-specific helper script in `skills/elementor-wordpress/scripts/` first.
 
 ---
 
@@ -280,7 +462,21 @@ Every element has `"id"` (unique 8-char hex), `"elType"`, `"isInner"`, `"isLocke
 
 ---
 
-### Critical settings rules (sourced from live Elementor editor inspection)
+### Critical settings rules (sourced from PHP source + live Elementor editor inspection)
+
+**⚠️ Default flex direction is COLUMN, not row!**
+The `.e-con.e-flex` CSS sets `--flex-direction: column` as the default. You MUST explicitly set `"flex_direction": "row"` on any horizontally-arranged container. Omitting it causes items to stack vertically.
+
+**⚠️ `_flex_grow`/`_flex_shrink` require `_flex_size: "custom"` to have any effect.**
+Elementor skips CSS generation for controls that don't meet their `condition`. The `_flex_grow` and `_flex_shrink` controls have `condition: { size: "custom" }`. Use `_flex_size: "grow"` as a simpler alternative — it sets `--flex-grow: 1; --flex-shrink: 0` directly without conditions.
+
+**Flex child sizing — use `_flex_size` on child elements:**
+| Intent | Setting |
+|--------|---------|
+| Child grows to fill space | `"_flex_size": "grow"` |
+| Child doesn't grow or shrink | `"_flex_size": "none"` |
+| Custom grow/shrink values | `"_flex_size": "custom", "_flex_grow": 1, "_flex_shrink": 1` |
+| Default (browser decides) | Omit `_flex_size` |
 
 | Wrong (will be ignored) | Correct |
 |------------------------|---------|
@@ -293,6 +489,8 @@ Every element has `"id"` (unique 8-char hex), `"elType"`, `"isInner"`, `"isLocke
 | `"gap"` (bare) | `"flex_gap"` or `"grid_gaps"` |
 | `"_grid_column"`, `"_grid_row"` | `"grid_column"`, `"grid_row"` |
 | `"background_color": "#hex"` alone | Always add `"background_background": "classic"` too |
+| Omitting `"flex_direction"` on row container | `"flex_direction": "row"` — default is column! |
+| `"_flex_grow": 1` without `_flex_size` | `"_flex_size": "grow"` or `"_flex_size": "custom", "_flex_grow": 1` |
 
 ---
 
@@ -315,7 +513,7 @@ Every element has `"id"` (unique 8-char hex), `"elType"`, `"isInner"`, `"isLocke
   "text_padding": { "unit": "px", "top": 10, "right": 24, "bottom": 10, "left": 24, "isLinked": false } }
 ```
 
-**Image:** `{ "image": { "url": "REPLACE", "id": "" }, "image_size": "full" }`
+**Image:** `{ "image": { "url": "REPLACE", "id": "" }, "image_size": "full", "_flex_size": "grow" }` — add `_flex_size` to control how the image fills its flex parent
 
 **Nav Menu (Pro):** `{ "layout": "horizontal", "text_color": "#5A6070", "text_color_hover": "#1A5276" }`
 
@@ -327,9 +525,11 @@ Every element has `"id"` (unique 8-char hex), `"elType"`, `"isInner"`, `"isLocke
 
 ---
 
-## Step 6 — Sitewide Header & Footer (ALWAYS LAST)
+## Step 7 — Sitewide Header & Footer (ALWAYS LAST)
 
 Build the Header and Footer as **Theme Builder templates**, not as part of any page.
+
+This step assumes the active WordPress theme is **Hello Elementor**. If it is not active, stop and switch to it before importing or assigning Theme Builder templates.
 
 ### Header template
 
@@ -446,7 +646,7 @@ Or use Elementor's built-in: widget → Style → Border → Box Shadow → add 
 
 ### HTML Mockup Animations
 
-When building section mockups in Step 4, always include CSS animations so the user can feel the motion before approving:
+When building section mockups in Step 5, always include CSS animations so the user can feel the motion before approving:
 
 ```css
 /* Entrance — apply to cards, headings */
@@ -518,25 +718,39 @@ If the global IDs aren't known yet, add a comment in the JSON file noting which 
 
 ## Assets — Images & Icons
 
+This reference supports **Step 4**.
+
 **Images:** Source from [freepik.com](https://www.freepik.com)
-- Search for high-quality photos, illustrations, or vectors relevant to the section topic
+- If an approved mockup already contains specific image URLs or clearly chosen real photos, reuse those exact images or source the closest acceptable equivalent. Do not swap in a different visual style.
+- Default to **real photos** that are directly relevant to the project, audience, activities, or outcomes
+- Do **not** use illustration styles such as Storyset / Rafiki / Amico / Bro / Cuate / Pana unless the user explicitly asks for illustrations
+- Avoid generic abstract AI backgrounds, random business stock, or decorative tech imagery when a real project-relevant image is available
 - Prefer license-free (Free plan) or note if Premium is required
 - Download at highest resolution available, save to `assets/images/` in the repo
-- In HTML mockups use the direct Freepik CDN URL or a downloaded file path
-- In Elementor JSON leave `"image": { "url": "", "id": "" }` with a comment referencing the chosen image filename
+- In HTML mockups use the downloaded file path or the approved asset URL
+- Upload the approved images to the WordPress Media Library and place them in the actual Elementor widgets/templates
+- Do not leave `"image": { "url": "", "id": "" }` placeholders on the actual site; replace them with the uploaded WordPress media asset before handoff
 
 **Icons:** Source from [flaticon.com](https://www.flaticon.com)
+- If the approved mockup uses emoji chips, flags, numbers, or simple accent markers instead of a formal icon pack, preserve that treatment. Do not force Flaticon icons into the design.
 - Use SVG format where possible for crisp rendering at all sizes
 - Stick to one icon style/pack per site for visual consistency
+- Choose icons that clearly match the real project concepts on the page (for example learning, teachers, MOOC, handbook, partners, contact)
+- Avoid decorative or gimmicky AI icons that do not help the content
 - Save to `assets/icons/` in the repo
 - In HTML mockups embed as inline `<img>` or inline SVG
-- In Elementor use the Icon widget or Icon Box widget with the uploaded SVG
+- In Elementor use the Icon widget or Icon Box widget with the uploaded SVG or selected icon, and make sure the live site reflects the approved choice
 
 **Workflow for each section:**
 1. Identify what image/icon the section needs
-2. Search Freepik / Flaticon, pick the best match
-3. Note the URL and filename alongside the section plan
-4. Use it in the HTML mockup before generating JSON
+2. Search Freepik / Flaticon and shortlist 2-3 appropriate options
+3. If an approved mockup already exists, compare every option against that approved visual direction before showing it to the user
+4. Favor real project-relevant photos over illustrations unless the user explicitly asked for illustrated assets
+5. Record the URL, title, free/premium status, and why the asset is relevant to the project
+6. Get user approval on the chosen option
+7. Download the approved asset to the repo
+8. Upload it to WordPress and place it in the relevant Elementor widget/template
+9. Use the approved live asset in the HTML mockup and the final build
 
 ---
 
@@ -595,7 +809,7 @@ Apply spacing with CSS classes on each container's **Advanced → CSS Classes** 
 | `section-full` | — | No side padding, 100% wide |
 | `section-offset` | adds header offset | First section under sticky header |
 
-**Inject this CSS into Appearance → Customize → Additional CSS:**
+**Create this in Fluent Snippets as a CSS snippet named `Fuild Containers for Elementor with Clamp`, then publish and activate it:**
 
 ```css
 :root {
@@ -688,6 +902,11 @@ Apply spacing with CSS classes on each container's **Advanced → CSS Classes** 
 - Lives inside the Theme Builder → Header template only
 - Layout: `horizontal` desktop, `dropdown` mobile
 - Connects to a WordPress menu under Appearance → Menus
+- If no Primary/Header menu is set yet, create a menu named **Main Menu** and assign it first
+- Always point the Nav Menu widget at **Main Menu**
+- For a **one-page** site, populate **Main Menu** with Custom Links to section IDs
+- For a **multipage** site, populate **Main Menu** with the actual WordPress pages
+- Keep `Main Menu` in the same order the sections appear on the page, or the same order the pages were approved in planning
 - Never build navigation with links or buttons manually
 
 ---
@@ -754,7 +973,24 @@ Before finalizing any page or template:
 - [ ] No containers nested inside containers (check Navigator panel)
 - [ ] Optimized DOM Output experiment enabled (Elementor → Settings → Experiments)
 - [ ] Improved CSS Loading experiment enabled
+- [ ] Fluent Snippets plugin installed and active
+- [ ] `Fuild Containers for Elementor with Clamp` is published and active
 - [ ] All containers use `section-*` class, no inline padding
+- [ ] `Main Menu` exists and is assigned to the Primary/Header menu location
+- [ ] One-page sites use `Main Menu` custom links to section IDs
+- [ ] Multipage sites use real WordPress pages in `Main Menu`
+- [ ] `Main Menu` order matches the actual section order for one-page sites or the approved page order for multipage sites
+- [ ] Required Freepik / Flaticon assets were shortlisted and approved before section mockups
+- [ ] Approved images are real and directly relevant to the project unless the user explicitly approved illustrations
+- [ ] Approved images were uploaded to WordPress and placed in the actual Elementor widgets/templates
+- [ ] Approved mockup and live site were compared visually at matching viewport sizes
+- [ ] A side-by-side comparison artifact or equivalent visual check was created before handoff
+- [ ] Live frontend matches the approved page plan and selected design direction
+- [ ] Approved images and icons are the ones showing on the public frontend
+- [ ] No Elementor placeholder images or generic fallback icons remain
+- [ ] Any mismatches found during verification were fixed on the live site, not only in local files
+- [ ] Desktop and mobile Playwright checks completed on the public frontend
+- [ ] Expected headings, anchors, and menu targets were confirmed with DOM/source checks
 - [ ] No empty containers or leftover widgets
 - [ ] All images have ALT text
 - [ ] Hero images: loading = `eager`; below-fold: loading = `lazy`
@@ -770,6 +1006,12 @@ Before finalizing any page or template:
 | Nav built with Link widgets | Use Nav Menu widget + WP menu |
 | Fixed px container widths | Use % or auto |
 | Legacy Section + Column | Rebuild with Containers |
+| Building on a block theme like Twenty Twenty-Five | Install and activate Hello Elementor first |
+| Using Elementor Canvas for a normal site page | Keep the page on the WordPress Default template |
 | Forgetting mobile Direction → Column | Set at tablet/mobile breakpoint |
 | Spacer widgets between sections | Use `section-*` padding on the container |
 | Header/footer built on the page | Use Theme Builder templates with Entire Site condition |
+| Leaving the Fluent Snippets CSS snippet in draft | Publish and activate `Fuild Containers for Elementor with Clamp` |
+| Header Nav Menu has no WordPress menu behind it | Create `Main Menu`, assign the Primary/Header location, and select it in the Nav Menu widget |
+| Using page URLs for a one-page site's menu | Use `Main Menu` custom links to section IDs instead |
+| Menu items are out of order | Reorder `Main Menu` to match the actual section flow or approved page order |
